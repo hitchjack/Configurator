@@ -1,0 +1,6 @@
+ID,Name,Class,Duty,Size,StrokeLength,MaxDrop,MaxTowWeight,MaxTongueWeight,Description,Image,URL,Price,Status
+hj-1000,HitchJack 1000,I,Light,Standard,6",4",2000,200,Perfect for small trailers and light cargo.,assets/placeholder-product.svg,#,,coming-soon
+hj-2500,HitchJack 2500,II,Light,Standard,8",6",3500,350,Versatile mid-range option for boats and medium cargo.,assets/placeholder-product.svg,#,,coming-soon
+hj-5000,HitchJack 5000,III,Medium,Full,10",8",5000,500,Heavy-duty performance for larger boats and cargo.,assets/placeholder-product.svg,#,,coming-soon
+hj-7500,HitchJack 7500,III,Heavy,Full,12",10",7500,750,Top-tier electronic trailer hitch for serious towing.,assets/placeholder-product.svg,#,,coming-soon
+hj-10000,HitchJack 10000,IV,Extra Heavy,Full,14",12",10000,1000,Maximum capacity for heaviest towing applications.,assets/placeholder-product.svg,#,,placeholder
